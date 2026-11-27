@@ -1,0 +1,76 @@
+Task,Model,Mutation_Duration_s,Total_Mutants,Killed,Timeout,Survived,Skipped_Untested,Mutation_Score,Mutation_Status
+task_000,chatgpt,18.11,6,6,0,0,0,100.0,Completed
+task_001,chatgpt,45.77,17,17,0,0,0,100.0,Completed
+task_002,chatgpt,8.97,2,2,0,0,0,100.0,Completed
+task_003,chatgpt,22.25,8,8,0,0,0,100.0,Completed
+task_004,chatgpt,14.44,4,4,0,0,0,100.0,Completed
+task_005,chatgpt,21.26,6,6,0,0,0,100.0,Completed
+task_006,chatgpt,39.9,14,12,0,2,0,85.71,Completed
+task_007,chatgpt,5.5,1,1,0,0,0,100.0,Completed
+task_008,chatgpt,23.67,8,8,0,0,0,100.0,Completed
+task_009,chatgpt,15.16,5,5,0,0,0,100.0,Completed
+task_010,chatgpt,47.45,14,14,0,0,0,100.0,Completed
+task_011,chatgpt,12.68,4,4,0,0,0,100.0,Completed
+task_012,chatgpt,10.99,3,3,0,0,0,100.0,Completed
+task_013,chatgpt,8.82,2,2,0,0,0,100.0,Completed
+task_014,chatgpt,8.94,3,3,0,0,0,100.0,Completed
+task_015,chatgpt,9.46,3,3,0,0,0,100.0,Completed
+task_016,chatgpt,4.62,0,0,0,0,0,,No mutants generated
+task_017,chatgpt,23.34,8,8,0,0,0,100.0,Completed
+task_018,chatgpt,27.5,10,9,0,1,0,90.0,Completed
+task_019,chatgpt,60.95,24,23,0,1,0,95.83,Completed
+task_020,chatgpt,33.13,12,10,0,2,0,83.33,Completed
+task_021,chatgpt,15.79,5,5,0,0,0,100.0,Completed
+task_022,chatgpt,2.82,0,0,0,0,0,,No mutants generated
+task_023,chatgpt,2.71,0,0,0,0,0,,No mutants generated
+task_024,chatgpt,11.05,3,3,0,0,0,100.0,Completed
+task_000,claude,17.36,6,6,0,0,0,100.0,Completed
+task_001,claude,44.96,17,17,0,0,0,100.0,Completed
+task_002,claude,9.17,2,2,0,0,0,100.0,Completed
+task_003,claude,24.15,8,8,0,0,0,100.0,Completed
+task_004,claude,12.96,4,4,0,0,0,100.0,Completed
+task_005,claude,17.81,6,6,0,0,0,100.0,Completed
+task_006,claude,37.94,14,14,0,0,0,100.0,Completed
+task_007,claude,5.98,1,1,0,0,0,100.0,Completed
+task_008,claude,22.67,8,8,0,0,0,100.0,Completed
+task_009,claude,16.19,5,5,0,0,0,100.0,Completed
+task_010,claude,50.09,14,14,0,0,0,100.0,Completed
+task_011,claude,13.55,4,4,0,0,0,100.0,Completed
+task_012,claude,11.0,3,3,0,0,0,100.0,Completed
+task_013,claude,7.89,2,2,0,0,0,100.0,Completed
+task_014,claude,11.4,3,3,0,0,0,100.0,Completed
+task_015,claude,10.83,3,3,0,0,0,100.0,Completed
+task_016,claude,2.86,0,0,0,0,0,,No mutants generated
+task_017,claude,24.25,8,8,0,0,0,100.0,Completed
+task_018,claude,29.11,10,9,0,1,0,90.0,Completed
+task_019,claude,63.05,24,23,0,1,0,95.83,Completed
+task_020,claude,34.38,12,11,0,1,0,91.67,Completed
+task_021,claude,16.21,5,5,0,0,0,100.0,Completed
+task_022,claude,3.43,0,0,0,0,0,,No mutants generated
+task_023,claude,2.91,0,0,0,0,0,,No mutants generated
+task_024,claude,11.81,3,3,0,0,0,100.0,Completed
+task_000,gemini,17.57,6,6,0,0,0,100.0,Completed
+task_001,gemini,44.96,17,17,0,0,0,100.0,Completed
+task_002,gemini,8.91,2,2,0,0,0,100.0,Completed
+task_003,gemini,21.85,8,8,0,0,0,100.0,Completed
+task_004,gemini,13.41,4,4,0,0,0,100.0,Completed
+task_005,gemini,17.14,6,6,0,0,0,100.0,Completed
+task_006,gemini,38.36,14,11,0,3,0,78.57,Completed
+task_007,gemini,5.06,1,1,0,0,0,100.0,Completed
+task_008,gemini,23.63,8,8,0,0,0,100.0,Completed
+task_009,gemini,15.43,5,5,0,0,0,100.0,Completed
+task_010,gemini,67.2,14,14,0,0,0,100.0,Completed
+task_011,gemini,13.35,4,4,0,0,0,100.0,Completed
+task_012,gemini,9.43,3,3,0,0,0,100.0,Completed
+task_013,gemini,9.04,2,2,0,0,0,100.0,Completed
+task_014,gemini,10.17,3,3,0,0,0,100.0,Completed
+task_015,gemini,9.51,3,3,0,0,0,100.0,Completed
+task_016,gemini,4.15,0,0,0,0,0,,No mutants generated
+task_017,gemini,23.95,8,8,0,0,0,100.0,Completed
+task_018,gemini,26.64,10,9,0,1,0,90.0,Completed
+task_019,gemini,60.56,24,19,0,5,0,79.17,Completed
+task_020,gemini,32.74,12,9,0,3,0,75.0,Completed
+task_021,gemini,15.39,5,5,0,0,0,100.0,Completed
+task_022,gemini,4.06,0,0,0,0,0,,No mutants generated
+task_023,gemini,2.8,0,0,0,0,0,,No mutants generated
+task_024,gemini,6.84,3,3,0,0,0,100.0,Completed
